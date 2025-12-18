@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Delicious handmade momos. Order veg and non-veg momos online.">
+    <title>STUDENT HOSTEL MANAGEMENT SYSTEM</title>
+    <link rel="icon" href="hostel.jpg">
+    <link rel="stylesheet" href="mm.css">
+</head>
+<body>  
+    <script>
+    if(!localStorage.getItem("username")){
+        window.location.href = "login.html";
+    }
+</script>
+
+    <header class="navbar-header">
+        <div class="navbar-container">
+         
+            <div class="site-branding">
+                <h1>STUDENT HOSTEL MANAGEMENT SYSTEM</h1>
+               </div>
+            <nav class="navbar">
+                <ul class="nav-list">
+                    <li><a href="login.html">Login</a></li>
+<li><a href="#" onclick="logout()">Logout</a></li>
+
+                    <li><a href="#features">features</a></li>
+                    <li><a href="#About Us">About Us</a></li>
+                    <li><a href="#food menu">food menu</a></li>
+                    <li><a href="#Application form">Application form</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+<marquee> <p><em>🙏 AKSHAYA COLLAGE OF ENGINEERING AND TECHNOLOGY 🏣</em></p></marquee>  
+        <section id="features">
+<h2>features</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDasd4JPvcm8nxz6wYS5CdgcJlKFovl3YQhQ&s" alt="Hostel Bedroom">
+                    <h3>hostel bedroom</h3>
+                </article>
+                <article class="card">
+                    <img src="https://content3.jdmagicbox.com/comp/def_content/cricket-ground-on-hire/oakf3vejqi-cricket-ground-on-hire-7-v6j5f.jpg" alt="Playground">
+                    <h3>Play ground</h3>
+                </article>
+                <article class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYB4Pl-AFFkKLWqXT4qhhGMODgD-93wFKwA724urH74Bgg7tizAezxmzA5yD26zdymef8&usqp=CAU" alt="Fried Momo">
+                    <h3>Emergency Room</h3>
+                </article>
+                <article class="card">
+                    <img src="https://i.pinimg.com/736x/5b/c2/c9/5bc2c98080516ab9382c46362f85f0bf.jpg" alt="Paneer Momo">
+                    <h3>Hostel Mess</h3>
+                </article>
+                <article class="card">
+                    <img src="https://content.jdmagicbox.com/v2/comp/bangalore/h3/080pxx80.xx80.230626132033.s5h3/catalogue/jeeves-cleaners-electronic-city-phase-2-bangalore-laundry-services-45phmv5crv.jpg" alt="Cheese Momo">
+                    <h3>Laundry</h3>
+                </article>
+                <article class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWJKGg0Azr9TUiv4oO30rDeFHS90JA3JQYB37VwzSkr3DiU1g7JiPWoU2MThPJiOatTi0&usqp=CAU" alt="Honey Momo">
+                    <h3>Medical Shop</h3>
+                </article>
+            </div>
+        </section>
+        <section id="About Us">
+            <h2>About Us</h2>
+            <p>
+                <strong>WELCOME TO ALL</strong>
+            </p>
+                   <p>Akshaya College of Engineering and Technology (ACET) offers separate, well-furnished hostels for boys and girls on campus with basic amenities like beds, tables, chairs, water, and electricity, plus Wi-Fi, while providing hygienic veg/non-veg food with changing menus and maintaining discipline with wardens and security, though room sharing (typically 4 per room) and specific rules apply, with fees around ₹50,000-₹70,000/year (excluding food)</p>
+        </section>
+<section id="food menu">
+    <h2>Weekly Food Timetable</h2>
+<div class="menu-table-wrapper">
+    <table class="royal-menu" id="menuTable">
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>Breakfast</th>
+                <th>Lunch</th>
+                <th>Snacks</th>
+                <th>Dinner</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Monday</td>
+                <td>Idli, Sambar</td>
+                <td>Rice, Veg Curry</td>
+                <td>Tea, Biscuits</td>
+                <td>Chapati, Dal</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>Dosa</td>
+                <td>Rice, Sambar</td>
+                <td>Samosa</td>
+                <td>Rice, Curry</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>Pongal</td>
+                <td>Rice, Rasam</td>
+                <td>Bajji</td>
+                <td>Chapati, Kurma</td>
+            </tr>
+            <tr>
+                    <td>Thursday</td>
+                    <td>Upma</td>
+                    <td>Rice, Veg Curry</td>
+                    <td>Cookies, Tea</td>
+                    <td>Rice, Dal Fry</td>
+                </tr>
+                <tr>
+                    <td>Friday</td>
+                    <td>Idli, Chutney</td>
+                    <td>Rice, Chicken Curry</td>
+                    <td>Puffs</td>
+                    <td>Chapati, Veg Curry</td>
+                </tr>
+                <tr>
+                    <td>Saturday</td>
+                    <td>Dosa</td>
+                    <td>Rice, Egg Masala</td>
+                    <td>Juice</td>
+                    <td>Rice, Veg Curry</td>
+                </tr>
+                <tr>
+                    <td>Sunday</td>
+                    <td>Poori, Masala</td>
+                    <td>Special Meals</td>
+                    <td>Cake</td>
+                    <td>Light Dinner</td>
+                </tr>
+        </tbody>
+    </table>
+</div>
+<button class="btn primary edit-btn" onclick="enableEdit()">Edit Menu</button>
+<button class="btn secondary edit-btn" onclick="saveMenu()">Save Menu</button>
+<script>
+function enableEdit() {
+    let table = document.getElementById("menuTable");
+    let cells = table.getElementsByTagName("td");
+
+    for (let i = 1; i < cells.length; i++) {
+        cells[i].setAttribute("contenteditable", "true");
+        cells[i].style.backgroundColor = "#2c3e50";
+    }
+}
+
+function saveMenu() {
+    let table = document.getElementById("menuTable");
+    let cells = table.getElementsByTagName("td");
+
+    for (let i = 1; i < cells.length; i++) {
+        cells[i].setAttribute("contenteditable", "false");
+        cells[i].style.backgroundColor = "transparent";
+    }
+
+    alert("Food Menu Updated Successfully!");
+}
+</script>
+
+        <section id="Application form">
+            <h2>Application form</h2>
+            <form class="order-form">
+                <p>
+                    Student Name:
+                    <input type="text" placeholder="Enter your name" required>
+                </p>
+                <p>
+                    Father Name:
+                    <input type="text" placeholder="Enter your name" required>
+                </p>
+                <p>
+                    Mother Name:
+                    <input type="text" placeholder="Enter your name" required>
+                </p>
+                <p>
+                    Gardian Name:
+                    <input type="text" placeholder="Enter your name" required>
+                </p>
+                <p>
+                    Email:
+                    <input type="email" placeholder="Enter your email" required>
+                </p>
+                <p>
+                    Select department:
+                    <select required>
+                        <option disabled selected hidden>Choose department</option>
+                        <option>CSE</option>
+                        <option>ECE</option>
+                        <option>AIDS</option>
+                        <option>EEE</option>
+                        <option>MECT</option>
+                        <option>MECH</option>
+                        <option>CSBS</option>
+                    </select>
+                </p>
+                  <p>
+                    Student Ph.No:
+                    <input type="tel" placeholder="Enter mobile number" required>
+                </p>
+                <p>
+                    Parent Ph.No:
+                    <input type="number" min="1" placeholder="Enter quantity" required>
+                </p>
+                <p>
+                    <button class="btn primary">Apply</button>
+                    <button type="reset" class="btn secondary">Cancel</button>
+                </p>
+            </form>
+        </section>
+    </main>
+    <footer id="contact" class="site-footer">
+        <p>Contact:1234567890</p>
+        <p>Mail:acetcbe@gmail.com</p>
+        <p>&copy;. All rights reserved .</p>
+        <p>For Best Education</p>
+    </footer>
+<script>
+function logout(){
+    alert("Logged out successfully");
+    window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>
